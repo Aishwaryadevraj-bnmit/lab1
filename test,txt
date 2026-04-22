@@ -1,0 +1,13 @@
+mkdir gitlab
+cd gitlab
+git init
+ls -a
+git config --global user.name "Komal"
+git config --global user.email "komalrajpurohit7259@gmail.com"
+echo "This is my first git repo" > readme.txt
+git status
+git add readme.txt
+git status
+git commit -m "Initial commit"
+echo "Git tracks file changes" >>  readme.txt
+git log
